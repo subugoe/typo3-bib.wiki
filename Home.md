@@ -1,1 +1,1 @@
-Welcome to the typo3-bib wiki!
+Here you will find relevant documentation for Bib-Extension.
