@@ -18,3 +18,23 @@ Features:
 * Export of the reference database to BibTeX or a homebrewn Bib XML format.
 * Import of references from a BibTeX file or a Bib XML file.
 * Localizations for English, German and Italian (very outdated).
+
+## Screenshots
+
+This screenshot shows a part of a publication list:
+
+[[/images/manual_html_5fb9edae.png|This screenshot shows a part of a publication list]] 
+
+
+A publication list during the edit mode:
+
+[[/images/manual_html_776314f7.png|A publication list during the edit mode]] 
+
+A publication list with import and export links:
+
+[[/images/manual_html_m80a1c01.png|A publication list with import and export links]] 
+
+The frontend publication reference editor:
+
+[[/images/manual_html_5deabdc9.png|The frontend publication reference editor]] 
+
