@@ -13,7 +13,7 @@ Pdf text searching has additional software requirements which are described in t
 
 ## The list view plugin
 
-|img-7|
+[[/images/manual_html_af63579.png|The list view plugin]]
 
 The frontend list view plugin shows a list of publication references
 and optionally offers an editor for adding new and editing existing
@@ -30,7 +30,7 @@ should be listed.
 
 Select both to get the default style.
 
-|img-8|
+[[/images/manual_html_m39d8805d.png|Select both to get the default style]]
 
 Now go the page where the list should appear and insert the
 **Publication list** frontend plugin. The most important thing to
@@ -40,12 +40,11 @@ plugin. You can also select multiple storage folders or use recursive
 folder lookup (enable secondary options). If no folder is selected the
 current page will be used.
 
-|img-9|
-
+[[/images/manual_html_2a4722df.png]]
 
 ### The "General" configuration sheet
 
-|img-10|
+[[/images/manual_html_720906e7.png|General configuration]]
 
 The general arrangement of the references in the list is defined by
 the  **List type** .
@@ -53,7 +52,7 @@ the  **List type** .
 **TypoScript (default)**
 
 The list type is read from the
-variableplugin.tx\_bib\_pi1.display\_mode
+variable `plugin.tx_bib_pi1.display_mode`
 
 **Simple**
 
@@ -75,7 +74,7 @@ up in front of each references.
 **TypoScript (default)**
 
 The enumeration style is determined from the
-variableplugin.tx\_bib\_pi1.enum\_style
+variable `plugin.tx_bib_pi1.enum_style`
 
 **Count (page)**
 
@@ -100,7 +99,7 @@ This shows no symbol at all.
 
 **File Icon**
 
-This a file icon which is a link when file\_url is set
+This a file icon which is a link when `file_url` is set
 
 **Show search** enables the search bar.
 
@@ -128,7 +127,7 @@ type. The  **Date sorting** determines if the sorting by the date
 fields is performed ascending or descending. **TypoScript (default)**
 
 The date sorting order is read from the
-variableplugin.tx\_bib\_pi1.date\_sorting
+variable `plugin.tx_bib_pi1.date_sorting`
 
 **Descending**
 
@@ -146,14 +145,14 @@ to not show all references at once but to show them page wise. The
 value determines the number of references on each page. A value of
 zero means to show all references and if the value is -1 then the
 number will be read from the TS variable
-plugin.tx\_bib\_pi1.items\_per\_page.
+`plugin.tx_bib_pi1.items_per_page`.
 
 Some publications have a long authors list which can be stripped down
 to only the first nauthors by  **Nr. of authors to display** . In case
 a publication has more authors than that the exceeding authors will be
 abbreviated with  *et al.* . A value of zero means to show all authors
 and if the value is -1 then the number will be read from the TS
-variable plugin.tx\_bib\_pi1.max\_authors.
+variable `plugin.tx_bib_pi1.max_authors`.
 
 Some statisticscan be displayed at the bottom of the publication list.
 The  **Statistic mode** determines what should be displayed.
@@ -161,7 +160,7 @@ The  **Statistic mode** determines what should be displayed.
 **TypoScript (default)**
 
 The statistic mode is read from the
-variableplugin.tx\_bib\_pi1.stat\_mode
+variable `plugin.tx_bib_pi1.stat_mode`
 
 **None**
 
@@ -183,7 +182,7 @@ bottom of a publication list.
 
 ### The "Filter" configuration sheet
 
-|img-11|
+[[/images/manual_html_19f4e193.png|Filter configuration]]
 
 In the  **Filter** sheet several filters can be applied to the
 publication list to e. g. select only publications of a certain author
@@ -197,11 +196,9 @@ Years and year ranges must be comma separated. A year is simly a year
 e. g. 2008but a year range can have one of three different
 appearances.
 
-- 2001-2012: All references from inclusive 2001 to inclusive 2012.
-
-- -2002: All references up to inclusive 2002.
-
-- 2004-: All references from inclusive 2004 on.
+* 2001-2012: All references from inclusive 2001 to inclusive 2012.
+* -2002: All references up to inclusive 2002.
+* 2004-: All references from inclusive 2004 on.
 
 Year matches are interpreted as "The publication was in one of the
 given years". A year filter rule could look like this
@@ -234,7 +231,7 @@ enabled.
 
 ### The "FE editor" configuration sheet
 
-|img-12|
+[[/images/manual_html_2c0a2bec.png|FE Editor configuration]]
 
 This sheets configures the frontend editor which is described in more
 detail later.
