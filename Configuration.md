@@ -2312,3 +2312,13 @@ plugin.tx\_bib\_pi1.import
          The wrap for the XML import link
    
    d
+
+
+## The HTML templates
+
+In construction of the list view all data from the database is merged
+into HTML templates which consists of blocks which are displayed or
+merged one into another depending on the situation. The location of
+the HTML template files in the local file system is set by the
+TypoScript variable `plugin.tx_bib_pi1.templates` and in the
+`plugin.tx_bib_pi1.xxxNav.template` variables.
