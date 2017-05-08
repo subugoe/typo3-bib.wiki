@@ -348,3 +348,8 @@ plugin {
   }
 }
 ```
+
+## Single view
+
+The single view must be enabled with TypoScript. The Reference Section
+has an example how to do this.
